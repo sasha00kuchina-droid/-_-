@@ -1,0 +1,14 @@
+/* Основные переменные проекта */
+:root {
+  --font-main: "Inter-Variable", Arial, sans-serif;
+  --font-accent: "PressStart2P-Regular", fantasy;
+  --content-width: 700px;
+  --main-color: #000;
+  --bg-color: #fff;
+  --accent-color: #000;
+  --button-text-color: #fff;
+  --border-color: #000;
+  --card-font-weight: 400;
+  --card-title-font-weight: 700;
+  --page-padding: 20px;
+}

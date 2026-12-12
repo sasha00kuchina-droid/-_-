@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Истории о сомнениях, ошибках и маленьких победах на пути к цели." />
+    <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/themes.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/animations.css" />
+    <script src="./scripts/set-theme.js"></script>
+  </head>
+  <body class="page">
+    <header class="header">
+      <a class="header__logo" href="#" aria-label="На главную">&lt;/HTML&gt;</a>
+      <h1 class="header__title">Закрывающий тег</h1>
+      <p class="header__subtitle">Теперь и в интернете</p>
+      <nav class="theme-menu" aria-label="Выбор темы">
+        <ul class="theme-menu__list">
+          <li class="theme-menu__item"><button class="theme-menu__button" type="button" data-theme="light">Светло</button></li>
+          <li class="theme-menu__item"><button class="theme-menu__button" type="button" data-theme="dark">Темно</button></li>
+          <li class="theme-menu__item"><button class="theme-menu__button" type="button" data-theme="auto">Авто</button></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="cards" aria-label="Истории">
+        <article class="card">
+          <h2 class="card__title">Фокус на задаче</h2>
+          <div class="card__image-wrap">
+            <span class="card__watermark" aria-hidden="true">&lt;focus&gt;</span>
+            <picture>
+              <source srcset="./images/optimality-d.avif" type="image/avif" />
+              <source srcset="./images/optimality-d.webp" type="image/webp" />
+              <img class="card__image filter-brightness" src="./images/optimality-d.jpg" alt="Рабочее пространство, где всё внимание сосредоточено на задаче" loading="lazy" />
+            </picture>
+          </div>
+          <div class="card__text">
+            <p>Иногда кажется, что нужно успеть всё и сразу. В такие моменты легко потерять из виду главное и начать переживать из-за каждой мелочи.</p>
+            <p>Но можно остановиться, выбрать одну задачу и спокойно двигаться к ней шаг за шагом. Не обязательно делать всё идеально с первой попытки.</p>
+          </div>
+          <div class="card__controls">
+            <button class="card__icon-button" type="button" aria-label="Поставить отметку нравится">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/>
+                  <path class="main-body" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/>
+                  <path class="core" d="M12 9H9V12H6V21H9V24H12V27H15V30H24V27H27V24H30V21H33V12H30V9H24V12H21V15H18V12H15V9H12Z"/>
+                </g>
+                <path class="sparks" d="M3 3V6M1.5 4.5H4.5M33 3V6M31.5 4.5H34.5M19.5 1V4M18 2.5H21M36 27V30M34.5 28.5H37.5"/>
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Когда ожидания не совпали с реальностью</h2>
+          <div class="card__image-wrap">
+            <span class="card__watermark" aria-hidden="true">&lt;reality&gt;</span>
+            <picture>
+              <source srcset="./images/expectations-d.avif" type="image/avif" />
+              <source srcset="./images/expectations-d.webp" type="image/webp" />
+              <img class="card__image filter-contrast" src="./images/expectations-d.jpg" alt="Момент, когда результат отличается от первоначального плана" loading="lazy" />
+            </picture>
+          </div>
+          <div class="card__text">
+            <p>Ты представлял, как всё получится: быстро, красиво и без единой ошибки. А потом открыл результат и понял, что реальность решила написать собственный сценарий.</p>
+            <p>Это не значит, что всё пошло не так. Иногда именно несовпадение ожиданий с реальностью помогает найти решение лучше первоначального.</p>
+          </div>
+          <div class="card__controls">
+            <button class="card__icon-button" type="button" aria-label="Поставить отметку нравится">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart"><path class="contour" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="main-body" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="core" d="M12 9H9V12H6V21H9V24H12V27H15V30H24V27H27V24H30V21H33V12H30V9H24V12H21V15H18V12H15V9H12Z"/></g><path class="sparks" d="M3 3V6M1.5 4.5H4.5M33 3V6M31.5 4.5H34.5M19.5 1V4M18 2.5H21M36 27V30M34.5 28.5H37.5"/>
+              </svg>
+            </button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Маленькие шаги — тоже прогресс</h2>
+          <div class="card__image-wrap">
+            <span class="card__watermark" aria-hidden="true">&lt;step&gt;</span>
+            <picture>
+              <source srcset="./images/walking-d.avif" type="image/avif" />
+              <source srcset="./images/walking-d.webp" type="image/webp" />
+              <img class="card__image filter-saturate" src="./images/walking-d.jpg" alt="Дорога, по которой можно двигаться постепенно" loading="lazy" />
+            </picture>
+          </div>
+          <div class="card__text">
+            <p>Большая цель иногда выглядит настолько огромной, что даже непонятно, с какой стороны к ней подступиться. Из-за этого можно долго откладывать первый шаг.</p>
+            <p>Попробуй разделить путь на небольшие этапы. Один сделанный шаг — уже движение вперёд, даже если со стороны оно кажется совсем незаметным.</p>
+          </div>
+          <div class="card__controls">
+            <button class="card__icon-button" type="button" aria-label="Поставить отметку нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="main-body" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="core" d="M12 9H9V12H6V21H9V24H12V27H15V30H24V27H27V24H30V21H33V12H30V9H24V12H21V15H18V12H15V9H12Z"/></g><path class="sparks" d="M3 3V6M1.5 4.5H4.5M33 3V6M31.5 4.5H34.5M19.5 1V4M18 2.5H21M36 27V30M34.5 28.5H37.5"/></svg></button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Ошибаться — нормально</h2>
+          <div class="card__image-wrap">
+            <span class="card__watermark" aria-hidden="true">&lt;error&gt;</span>
+            <picture>
+              <source srcset="./images/embarrassment-d.avif" type="image/avif" />
+              <source srcset="./images/embarrassment-d.webp" type="image/webp" />
+              <img class="card__image filter-blur" src="./images/embarrassment-d.jpg" alt="Размытая сцена как метафора неловкого момента" loading="lazy" />
+            </picture>
+          </div>
+          <div class="card__text">
+            <p>Ошибка может заставить усомниться в себе, особенно если кажется, что остальные всё понимают с первого раза. Но чужой путь почти никогда не виден целиком.</p>
+            <p>Ошибки — часть обучения. Важно не требовать от себя безупречности, а замечать, что можно попробовать иначе в следующий раз.</p>
+          </div>
+          <div class="card__controls">
+            <button class="card__icon-button" type="button" aria-label="Поставить отметку нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="main-body" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="core" d="M12 9H9V12H6V21H9V24H12V27H15V30H24V27H27V24H30V21H33V12H30V9H24V12H21V15H18V12H15V9H12Z"/></g><path class="sparks" d="M3 3V6M1.5 4.5H4.5M33 3V6M31.5 4.5H34.5M19.5 1V4M18 2.5H21M36 27V30M34.5 28.5H37.5"/></svg></button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Отдых — часть работы</h2>
+          <div class="card__image-wrap">
+            <span class="card__watermark" aria-hidden="true">&lt;pause&gt;</span>
+            <picture>
+              <source srcset="./images/rest-d.avif" type="image/avif" />
+              <source srcset="./images/rest-d.webp" type="image/webp" />
+              <img class="card__image filter-sepia" src="./images/rest-d.jpg" alt="Спокойный момент отдыха" loading="lazy" />
+            </picture>
+          </div>
+          <div class="card__text">
+            <p>Когда задача важная, легко забыть о перерывах и продолжать работать на автомате. Кажется, что остановка только отдалит результат.</p>
+            <p>На самом деле отдых помогает восстановить внимание. Иногда лучший способ продвинуться — ненадолго переключиться и вернуться со свежей головой.</p>
+          </div>
+          <div class="card__controls">
+            <button class="card__icon-button" type="button" aria-label="Поставить отметку нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="main-body" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="core" d="M12 9H9V12H6V21H9V24H12V27H15V30H24V27H27V24H30V21H33V12H30V9H24V12H21V15H18V12H15V9H12Z"/></g><path class="sparks" d="M3 3V6M1.5 4.5H4.5M33 3V6M31.5 4.5H34.5M19.5 1V4M18 2.5H21M36 27V30M34.5 28.5H37.5"/></svg></button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Не сравнивай свой путь с чужим</h2>
+          <div class="card__image-wrap">
+            <span class="card__watermark" aria-hidden="true">&lt;alone&gt;</span>
+            <picture>
+              <source srcset="./images/loneliness-d.avif" type="image/avif" />
+              <source srcset="./images/loneliness-d.webp" type="image/webp" />
+              <img class="card__image filter-grayscale" src="./images/loneliness-d.jpg" alt="Одинокая фигура в большом пространстве" loading="lazy" />
+            </picture>
+          </div>
+          <div class="card__text">
+            <p>В интернете легко увидеть чужие достижения и решить, что ты сильно отстаёшь. Но мы сравниваем свой обычный день с чьей-то самой удачной картинкой.</p>
+            <p>У каждого свой темп, обстоятельства и стартовая точка. Сравнивай себя сегодняшнего с собой вчерашним — так заметнее собственный прогресс.</p>
+          </div>
+          <div class="card__controls">
+            <button class="card__icon-button" type="button" aria-label="Поставить отметку нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="main-body" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="core" d="M12 9H9V12H6V21H9V24H12V27H15V30H24V27H27V24H30V21H33V12H30V9H24V12H21V15H18V12H15V9H12Z"/></g><path class="sparks" d="M3 3V6M1.5 4.5H4.5M33 3V6M31.5 4.5H34.5M19.5 1V4M18 2.5H21M36 27V30M34.5 28.5H37.5"/></svg></button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Не бойся начинать сначала</h2>
+          <div class="card__image-wrap">
+            <span class="card__watermark" aria-hidden="true">&lt;start&gt;</span>
+            <picture>
+              <source srcset="./images/boredom-d.avif" type="image/avif" />
+              <source srcset="./images/boredom-d.webp" type="image/webp" />
+              <img class="card__image filter-hue" src="./images/boredom-d.jpg" alt="Новый взгляд на привычную ситуацию" loading="lazy" />
+            </picture>
+          </div>
+          <div class="card__text">
+            <p>Бывает, что интерес пропадает, привычный способ больше не работает, а результат не радует. В такой момент хочется всё бросить.</p>
+            <p>Можно изменить подход, вернуться на шаг назад или попробовать другой маршрут. Начать заново — не значит потерять весь предыдущий опыт.</p>
+          </div>
+          <div class="card__controls">
+            <button class="card__icon-button" type="button" aria-label="Поставить отметку нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="main-body" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="core" d="M12 9H9V12H6V21H9V24H12V27H15V30H24V27H27V24H30V21H33V12H30V9H24V12H21V15H18V12H15V9H12Z"/></g><path class="sparks" d="M3 3V6M1.5 4.5H4.5M33 3V6M31.5 4.5H34.5M19.5 1V4M18 2.5H21M36 27V30M34.5 28.5H37.5"/></svg></button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Ты уже многого добился</h2>
+          <div class="card__image-wrap">
+            <span class="card__watermark" aria-hidden="true">&lt;done&gt;</span>
+            <picture>
+              <source srcset="./images/unicorn-d.avif" type="image/avif" />
+              <source srcset="./images/unicorn-d.webp" type="image/webp" />
+              <img class="card__image filter-invert" src="./images/unicorn-d.jpg" alt="Необычный яркий образ как символ маленькой победы" loading="lazy" />
+            </picture>
+          </div>
+          <div class="card__text">
+            <p>Когда впереди ещё много планов, легко обесценить то, что уже получилось. Кажется, что сделанного недостаточно и нужно было быстрее.</p>
+            <p>Оглянись назад и вспомни, с чего начинал. Даже если путь ещё не закончен, у тебя уже есть опыт, знания и результаты, которыми можно гордиться.</p>
+          </div>
+          <div class="card__controls">
+            <button class="card__icon-button" type="button" aria-label="Поставить отметку нравится"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="main-body" d="M12 6H9V9H6V12H3V21H6V24H9V27H12V30H15V33H24V30H27V27H30V24H33V21H36V12H33V9H30V6H24V9H21V12H18V9H15V6H12Z"/><path class="core" d="M12 9H9V12H6V21H9V24H12V27H15V30H24V27H27V24H30V21H33V12H30V9H24V12H21V15H18V12H15V9H12Z"/></g><path class="sparks" d="M3 3V6M1.5 4.5H4.5M33 3V6M31.5 4.5H34.5M19.5 1V4M18 2.5H21M36 27V30M34.5 28.5H37.5"/></svg></button>
+            <button class="card__like-button button" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </section>
+
+      <button class="save-button button" type="button" onclick="document.getElementById('save-dialog').showModal()">
+        <svg viewBox="0 0 21 21" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+      <dialog class="save-dialog" id="save-dialog">
+        <div class="save-dialog__content">
+          <svg viewBox="0 0 21 21" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+          <p>Вставьте дискету, чтобы продолжить</p>
+        </div>
+        <button class="button save-dialog__button" type="button" onclick="document.getElementById('save-dialog').close()"><span class="button__text">ОК</span></button>
+      </dialog>
+    </main>
+    <script src="./scripts/like.js"></script>
+  </body>
+</html>

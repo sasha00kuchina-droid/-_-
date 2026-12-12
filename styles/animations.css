@@ -1,0 +1,22 @@
+/* Анимация сердца и кнопок */
+@keyframes heart-pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+@keyframes sparks {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+.like-icon .contour { fill: var(--main-color); transition: fill .3s linear; }
+.like-icon .main-body { fill: transparent; transition: fill .3s linear; }
+.like-icon .core { fill: transparent; transition: fill .3s linear .03s; }
+.like-icon .sparks { fill: none; stroke: var(--main-color); stroke-width: 1.5; opacity: 0; }
+.like-icon.is-liked .main-body { fill: #f00; }
+.like-icon.is-liked .core { fill: #f00; }
+.like-icon.is-liked .contour { fill: #f00; }
+.like-icon.is-liked { animation: heart-pop .3s ease-in .1s; }
+.like-icon.is-liked .sparks { animation: sparks .3s ease-in .3s; }
+.card__icon-button:hover .like-icon .main-body { fill: var(--heart-hover); }
+.card__icon-button:hover .like-icon .core { fill: var(--heart-hover); }
+.card__icon-button:active .like-icon { transform: scale(.9); }
